@@ -1,0 +1,79 @@
+:root {
+    --bg: #f8f9fa;
+    --card-bg: #ffffff;
+    --prio-1: #2ecc71;
+    --prio-2: #f1c40f;
+    --prio-3: #e74c3c;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--bg);
+    display: flex;
+    justify-content: center;
+    padding: 50px;
+}
+
+.main-container {
+    width: 100%;
+    max-width: 600px;
+}
+
+.add-form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 30px;
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.task-card {
+    background: var(--card-bg);
+    margin-bottom: 15px;
+    padding: 20px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.03);
+    border-left: 6px solid;
+    transition: 0.3s;
+}
+
+.task-card:hover { transform: translateY(-5px); }
+
+/* Culori dinamice */
+.prio-1 { border-left-color: var(--prio-1); }
+.prio-2 { border-left-color: var(--prio-2); }
+.prio-3 { border-left-color: var(--prio-3); }
+
+.completed { opacity: 0.5; text-decoration: line-through; }
+
+.btn-delete { color: #e74c3c; text-decoration: none; font-weight: bold; }
+.btn-done { color: #2ecc71; text-decoration: none; margin-right: 15px; }
+
+.empty-state {
+    text-align: center;
+    padding: 40px;
+    color: #888;
+    background: rgba(255, 255, 255, 0.5); 
+    border-radius: 15px;
+    border: 2px dashed #ddd;
+}
+
+.empty-state h2 {
+    margin-top: 20px;
+    font-weight: 500;
+}
+
+.empty-state p {
+    font-size: 0.9em;
+}
+
+.completed { 
+    opacity: 0.5; 
+    text-decoration: line-through; 
+    filter: grayscale(100%); /* Adaugă asta pentru un efect și mai bun */
+}
